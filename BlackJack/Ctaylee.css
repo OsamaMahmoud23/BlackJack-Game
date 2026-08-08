@@ -1,0 +1,37 @@
+body{
+    background-image: url(BlackJackBack.jpg);
+    text-align: center;  
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    background-size: cover;
+    height: 100vh;
+    margin: 0;
+    color: aliceblue;
+}
+h1{
+    color: goldenrod;
+}
+#message-el{
+    font-style: italic;
+}
+#StartButton{
+    color: #016f32;
+    width: 150px;
+    background-color: goldenrod;
+    font-weight: bold;
+    border: none;
+    border-radius: 2px ;
+    display: block;
+    margin: 10px auto; 
+    padding: 6px 0;
+}
+#NewCard{
+    color: #016f32;
+    width: 150px;
+    background-color: goldenrod;
+    font-weight: bold;
+    border: none;
+    border-radius: 2px ;
+    display: block;
+    margin: 10px auto; 
+    padding: 6px 0;
+}
